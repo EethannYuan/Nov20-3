@@ -1,0 +1,262 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+    transition: all 0.3s ease;
+}
+
+body.dark-theme {
+    background-color: #1a1a1a;
+    color: #f4f4f4;
+}
+
+/* Header Styles */
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+/* Main Content */
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+body.dark-theme main {
+    background: #2d2d2d;
+    color: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #667eea;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #555;
+}
+
+body.dark-theme label {
+    color: #ccc;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+body.dark-theme input[type="text"],
+body.dark-theme input[type="email"] {
+    background: #3d3d3d;
+    border-color: #555;
+    color: #f4f4f4;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+/* Radio Group */
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+    margin-right: 0.5rem;
+}
+
+/* Button Styles */
+.button-group {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+button {
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#submitBtn, #calculateBtn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+#submitBtn:hover, #calculateBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+#cancelBtn {
+    background: #6c757d;
+    color: white;
+}
+
+#cancelBtn:hover {
+    background: #545b62;
+}
+
+#themeToggle {
+    background: #28a745;
+    color: white;
+    margin-top: 1rem;
+}
+
+#themeToggle:hover {
+    background: #218838;
+}
+
+/* Output Styles */
+#output {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: #f8f9fa;
+    border-radius: 5px;
+    border-left: 4px solid #667eea;
+}
+
+body.dark-theme #output {
+    background: #3d3d3d;
+}
+
+#resultDisplay {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #667eea;
+    padding: 1rem;
+    background: white;
+    border-radius: 5px;
+    text-align: center;
+}
+
+body.dark-theme #resultDisplay {
+    background: #4d4d4d;
+    color: #8c9eff;
+}
+
+/* Theme Switcher */
+.theme-switcher {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+/* Small text */
+small {
+    color: #666;
+    font-size: 0.875rem;
+}
+
+body.dark-theme small {
+    color: #999;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #333;
+    color: white;
+    margin-top: 2rem;
+}
+
+body.dark-theme footer {
+    background: #1a1a1a;
+}
+
+/* User Info Display */
+.user-info {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+body.dark-theme .user-info {
+    background: #3d3d3d;
+}
+
+.info-item {
+    margin-bottom: 0.5rem;
+    padding: 0.5rem;
+    border-bottom: 1px solid #eee;
+}
+
+body.dark-theme .info-item {
+    border-bottom-color: #555;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    font-weight: 600;
+    color: #667eea;
+}
+
+body.dark-theme .info-label {
+    color: #8c9eff;
+}
